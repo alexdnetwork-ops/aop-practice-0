@@ -1,4 +1,3 @@
-
 lengths = list(map(int, input("Довжини колод через пробіл: ").split()))
 k = int(input("Кількість потрібних шматків k: "))
 
